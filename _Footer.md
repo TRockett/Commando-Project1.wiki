@@ -1,3 +1,4 @@
-![](http://e.rpp-noticias.io/large/2016/09/26/143114_252766.png)# Test
+http://static.zerochan.net/Team.Rocket.full.1681478.jpg
+# Test
 
 First wiki
