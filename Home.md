@@ -1,1 +1,2 @@
 Welcome to the test1 wiki!
+[Visit the other page](https://github.com/marc094/test1/wiki/Other-Page)
