@@ -1,3 +1,4 @@
-   ##TEAM ROCKET##  
+   TEAM ROCKET   
+***
 
-    Project 1: "Commando"
+   Project 1: "Commando"
