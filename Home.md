@@ -24,6 +24,34 @@ Commando
  He is armed with a sub-machine gun with unlimited ammunition and a limited supply of hand grenades which can kill several    enemies at once. The game has a variety of levels and the maximum amount of players is 2.
 
 
+![](http://xtremeretro.com/wp-content/uploads/2016/10/Commando-Arcade-Coin-Op-Capcom-Xtreme-Retro-6.png)
 
 
+***
+### Members:
 
+_Pol Carrera's resposability and Github account:_
+* Art & Design
+* Github account: [Pol Carrera](https://github.com/PolCarCat)
+
+_Marc Gascon's resposability and Github account:_
+* QA
+* Github account: [Marc Gascon](https://github.com/Bbaayyuu)
+
+_Nina Lopez's resposability and Github account:_
+* Management
+* Github account: [Nina Lopez](https://github.com/ninalb13)
+
+_Marc Moreno's resposability and Github account:_
+* Code
+* Github account: [Marc Moreno](https://github.com/marc094)
+
+
+***
+## INDEX
+
+1. General Analysis
+2. Design
+3. UI
+4. Audio
+5. Art
