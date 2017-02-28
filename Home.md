@@ -50,8 +50,8 @@ _Marc Moreno's resposability and Github account:_
 ***
 ## INDEX
 
-1. General Analysis
-2. Design
-3. UI
-4. Audio
-5. Art
+1. [General Analysis](https://github.com/TRockett/Commando-Project1/wiki/General-Analysis)
+2. [Design](https://github.com/TRockett/Commando-Project1/wiki/Design)
+3. [UI](https://github.com/TRockett/Commando-Project1/wiki/UI)
+4. [Audio](https://github.com/TRockett/Commando-Project1/wiki/Audio)
+5. [Art](https://github.com/TRockett/Commando-Project1/wiki/Art)
