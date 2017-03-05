@@ -4,5 +4,5 @@ Super Joe have two weapons, a machine gun with infinite ammunition and limited g
 
 If one bullet hits Joe he will be dead, but he have two extra lives and when he have 10.000 points gets another, later every 50.000 points gets another with a maximum of three extra lives. Fortunately the enemy soldiers dies by one hit too.
 
-**Level Design**
+## **Level Design**
 ________________________________________________________
