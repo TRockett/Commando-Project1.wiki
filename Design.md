@@ -7,3 +7,11 @@ If one bullet hits Joe he will be dead, but he have two extra lives but he can g
 ## **Level Design**
 
 The game is divided in two stages, with four areas in each one. At the beginning Joe arrives at the first area with a helicopter and leaves him, then he has to go to the top of the screen where the enemy soldiers are. In the middle of each area there are a bridge that he have to cross and at the end of the first three areas of every stage there are a door which delimits the areas where a huge group of soldiers shots him, he can’t enter the door until there aren’t soldiers in the screen. At the end of the fourth area there’s a fortification that Joe have to destroy. Then the helicopter comes back and brings Joe to the next stage. When him have finished the two stages then he starts again in the first area, and he keeps repeating the two stages until he dies.
+
+**FIRST AREA**
+
+In the beginning of the game Joe jumps off the helicopter and the enemy soldiers starts coming. This level is a battlefield  with patches of grass and cliffs where they jump over and at the end a mortar soldier, later, passed the middle bridge there are a zone with walls where the soldiers hide and shoot.
+
+|hola|hola|
+|----|----|
+|que tal|ajbf|
