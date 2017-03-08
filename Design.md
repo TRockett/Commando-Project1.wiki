@@ -19,5 +19,5 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 |![](http://cdn.wikimg.net/strategywiki/images/1/1d/Commando_POW.png)|Prisioner Guards|1000|Two soldiers who lead an ally prisioner, they can't shoot anything but they will run away when Joe comes. If Joe kill both the ally removes his handcuffs and escapes|1,|
 |![](http://cdn.wikimg.net/strategywiki/images/9/96/Commando_Soldier_Mortar.png)|Mortar Soldier|500|In some places there are mortars, this mortars are used by a brown soldier. When Joes approaches him he will leave his position and will start shooting with a common minigun|1,|
 |![](http://cdn.wikimg.net/strategywiki/images/5/58/Commando_Soldier_Rock.png)|Rock Soldier|500|They are like the wall soldiers but with a rock intead of a wall|1,|
-|![](http://cdn.wikimg.net/strategywiki/images/d/d9/Commando_Commander.png)|Commander|2000|Singular enemy, who appears in very specific places and always alone. He can't shot but he will try to scape from Joe|1,2,3,4,5,6,7,8,9|
+|![](http://cdn.wikimg.net/strategywiki/images/d/d9/Commando_Commander.png)|Commander|2000|Singular enemy, who appears in very specific places and always alone. He can't shot but he will try to scape from Joe|1,2,3,4,5,6,7,8|
 
