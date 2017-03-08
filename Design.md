@@ -17,5 +17,7 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|Foot Soldier|200| The most common soldiers, they have a common gun and they can throw grenades. They are faster than Joe so they can shot more frequently. | 1,2,3,4,5,6,7,8
 |![](http://cdn.wikimg.net/strategywiki/images/c/c0/Commando_Soldier_Wall.png)|Wall Soldier|500|Soldiers covered in a wall, they can't be killed with the Joe's minigun, only with grenades and they can leave the wall and run|1,|
 |![](http://cdn.wikimg.net/strategywiki/images/1/1d/Commando_POW.png)|Prisioner Guards|1000|Two soldiers who lead an ally prisioner, they can't shoot anything but they will run away when Joe comes. If Joe kill both the ally removes his handcuffs and escapes|1,|
-|![](http://cdn.wikimg.net/strategywiki/images/9/96/Commando_Soldier_Mortar.png)|Mortar Soldier|500|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/9/96/Commando_Soldier_Mortar.png)|Mortar Soldier|500|In some places there are mortars, this mortars are used by a brown soldier. When Joes approaches him he will leave his position and will start shooting with a common minigun|1,|
+|![](http://cdn.wikimg.net/strategywiki/images/5/58/Commando_Soldier_Rock.png)|Rock Soldier|500|They are like the wall soldiers but with a rock intead of a wall|1,|
+|![](http://cdn.wikimg.net/strategywiki/images/d/d9/Commando_Commander.png)|Commander|2000|----|----|
 
