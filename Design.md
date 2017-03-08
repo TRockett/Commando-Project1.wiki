@@ -10,8 +10,8 @@ The game is divided in two stages, with four areas in each one. At the beginning
 
 **FIRST AREA**
 
-In the beginning of the game Joe jumps off the helicopter and the enemy soldiers starts coming. This level is a battlefield  with patches of grass and cliffs where they jump over and at the end a mortar soldier, later, passed the middle bridge there are a zone with walls where the soldiers hide and shoot.
+In the beginning of the game Joe jumps off the helicopter and the enemy soldiers starts coming. This level is a battlefield  with patches of grass and cliffs where they jump over and at the end a mortar soldier, later, passed the middle bridge where there is a soldier in a motorbike throwing grenades, there are a zone with walls where the soldiers get covered, and at the end Joe reaches the door.
 
-|hola|hola|
-|----|----|
-|que tal|ajbf|
+|Image|Name|Points|Description|Areas|
+|----|----|----|----|----|
+|http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png|ajbf|
