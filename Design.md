@@ -29,4 +29,7 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|----|----|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|----|2|
+|![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|----|2|
+|![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|----|2|
+|![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|----|2,|
