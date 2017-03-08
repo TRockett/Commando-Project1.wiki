@@ -21,3 +21,6 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 |![](http://cdn.wikimg.net/strategywiki/images/5/58/Commando_Soldier_Rock.png)|Rock Soldier|500|They are like the wall soldiers but with a rock intead of a wall|1,|
 |![](http://cdn.wikimg.net/strategywiki/images/d/d9/Commando_Commander.png)|Commander|2000|Singular enemy, who appears in very specific places and always alone. He can't shot but he will try to scape from Joe|1,2,3,4,5,6,7,8|
 
+
+**SECOND AREA**
+Here Joe starts in a flat field with enemys in trenches and vehicles, cars and motorbikes. If he goes forward there are some army tents where they emerge. Then there is the middle bridge. After the bridge there is another bridge but this one Joe has to pass over because there is a water lake. In the last part there are turret stations. In this area before passing the door the enemies will emerge from tunnel exits from the laterals of the screen.
