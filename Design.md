@@ -33,3 +33,5 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 |![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|----|2|
 |![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|----|2|
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|----|2,|
+|![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|----|----|
