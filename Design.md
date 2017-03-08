@@ -14,4 +14,6 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|Foot Soldier| 200 | The most common soldiers, they have a common gun and they can throw grenades. They are faster than Joe so they can shot more frequently. | 1,2,3,4,5,6,7,8
+|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|Foot Soldier|200| The most common soldiers, they have a common gun and they can throw grenades. They are faster than Joe so they can shot more frequently. | 1,2,3,4,5,6,7,8
+|----|----|----|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/c/c0/Commando_Soldier_Wall.png)|Wall Soldier|500|Soldiers covered in a wall, they can't be killed with the Joe's minigun, only with grenades|1,|
