@@ -14,4 +14,4 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|ajbf|
+|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|Foot Soldier| 200 | This is the most fweri | 1,2,3,4,5,6,7,8
