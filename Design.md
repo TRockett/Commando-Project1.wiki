@@ -28,5 +28,5 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 Here Joe starts in a flat field with enemys in trenches and vehicles, cars and motorbikes. If he goes forward there are some army tents where they emerge. Then there is the middle bridge. After the bridge there is another bridge but this one Joe has to pass over because there is a water lake. In the last part there are turret stations. In this area before passing the door the enemies will emerge from tunnel exits from the laterals of the screen.
 
 |Image|Name|Points|Description|Areas|
-|![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|----|----|----|----|
 |----|----|----|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|----|----|----|----|
