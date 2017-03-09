@@ -39,7 +39,7 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|Soldiers in trenchs, they can't move but they can only be killed by grenades.|2,|
 |![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoots bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, they can't move so they are an easy target. |2|
-|![](http://cdn.wikimg.net/strategywiki/images/7/70/Commando_Turret.png)|Turrets|-|Bulding with small windows where the soldiers shoot. But their guns shoot bigger bullets so there are harder to dodge. |2|
+|![](http://cdn.wikimg.net/strategywiki/images/7/70/Commando_Turret.png)|Turrets|500(First hit) 1000(Second hit)|Bulding with small windows where the soldiers shoot. But their guns shoot bigger bullets so there are harder to dodge. It haves 2 hit points, but the regular gun doesn't affect, so Joe has to throw two grenades. |2|
 
 
 **THIRD AREA**
@@ -51,3 +51,11 @@ In this phase Joe starts in a zone full of militar cement cabins, where the enem
 |![](http://cdn.wikimg.net/strategywiki/images/7/77/Commando_Gunner.png)|Truck Soldier|200|There are common foot soldiers, but they come to the battle field riding a truck and at certain point they jump out.|----|
 |![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio1.jpg)|Charge Truck|-|Vehicle that carries the Truck soldiers, they stop at the middle of his path and drops the truck soldiers, and this trucks always goes horitzontal.|3|
 |![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio2.jpg)|Molotov truck|-|It's a vehicle that has a common soldier in the back of the truck throwing molotov cocktail. The molotov haves the same effect that the grenades, but with a different sprite.|3|
+
+**FORTH AREA**
+
+This is the last area of the stage. Joe after crossing the third door reaches a zone where initial there are three giant horitzontal rifts with three metal bridges. Then there is a militar airport with a jet landed, in this part there are some structures like tends or vigilance towers, so the enemies appears from the most unexpected places. At the end there is the militar fortification, the main objective of Joe's mission. It's a two height building with windows in each floor. In this windows there are soldiers shooting at Joe and the enemies in the first floor can be killed with grenades. After killing eveyone Joe sets the fort on fire and jumps out.
+
+|Image|Name|Points|Description|Areas|
+|----|----|----|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/f/f3/Commando_Soldier_Tower.png)|Tower Soldier|-|This soldier is static in the top off his tower, |----|
