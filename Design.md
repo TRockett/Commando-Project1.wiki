@@ -1,8 +1,11 @@
 ![](https://www.arcade-museum.com/images/118/1181242070156.jpg)   
 
-The game takes place in a military war. The main character is a soldier called Super Joe, who has to fight against the enemy army, save ally prisoners and destroy their fortifications. 
+**NARRATIVE**
+The game takes place in a military war specifically in a battle field full of cross fire and explosions. The main character is a soldier called Super Joe, who has to fight against the enemy army, save ally prisoners and destroy their fortifications. 
 
-Super Joe have two weapons, a machine gun with infinite ammunition and limited grenades. The machine gun shoots in the direction where Joe is looking and has a limited distance. In the other hand the grenades always go vertically forward, Joe starts with 6 grenades but there are more grenades in boxes around the stages that he can get.
+## **GAMEPLAY**
+Super Joe have two weapons, a machine gun with infinite ammunition and limited grenades. The machine gun shoots in the direction where Joe is looking and has a limited distance. In the other hand the grenades always go vertically forward,
+the grenade is a projectile thrown with the hand that in certain distance explodes kills every near enemy unit. Joe starts with 6 grenades but there are more grenades in boxes around the stages that he can get.
 
 If one bullet hits Joe he will die, he has two extra lives but he can get more: when he reaches 10.000 points he gets another life, later every 50.000 points he gets another life with a maximum of three extra lives. Fortunately the enemy soldiers die by one hit too.
 
