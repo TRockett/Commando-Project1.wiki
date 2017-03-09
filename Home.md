@@ -1,6 +1,6 @@
 #  **TEAM ROCKET**   
 
-
+![](https://github.com/TRockett/Commando-Project1/blob/master/logo%20team%20rocket.jpg?raw=true)
 ##  Project 1: "Commando"
 
 ***
