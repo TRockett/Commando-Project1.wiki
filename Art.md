@@ -1,4 +1,5 @@
-ART STYLE
+**ART STYLE**
+
 The art style goes directly connected with the plot of the video game. The entire game takes part in a dried, but also a tropical place because there are some palm trees and grass regions. After, a deserted and destroyed way appears where the effects of the war are shown with the construction of some bunkers, turrets and trenches. 
  
 During the game, all levels follow a similar art style, as they have some references to military concepts as structures, vehicles and soldiers. When we start the game, the majority of the colours that appear are more colourful and energetic (green for the grass and palm trees, blue for the pool waters) and when pass through the first bridge the colour theme change radically, replacing all greens by oranges and browns. After the first metallic door (the entry to the enemy zone) all colours follow the same tone except a river (2nd zone) and the vegetation of the 4th zone. The different colour of the soldier (turquoise blue) compared to the enemies (greys, browns and greens) helps us to perfectly distinguish him from the rest, making the gameplay easier. Furthermore, the colours and the environment of the first level let us see that the character will be alone in a difficult scenario. 
