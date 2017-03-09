@@ -45,3 +45,5 @@ In this phase Joe starts in a zone full of militar cement cabins, where the enem
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
 |![](http://cdn.wikimg.net/strategywiki/images/7/77/Commando_Gunner.png)|Truck Soldier|200|----|----|
+|![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio1.jpg)|----|----|----|----|
+|![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio2.jpg)|----|----|----|----|
