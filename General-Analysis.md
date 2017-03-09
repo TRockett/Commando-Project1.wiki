@@ -15,7 +15,7 @@ The game was really well received in the arcade scene: it received several award
 
 
 ![](https://i.ytimg.com/vi/1SP94GUUSrM/maxresdefault.jpg)
-Commando Cabin
+Commando Upright Cabin
 
 ## **Technical Profile**
 
