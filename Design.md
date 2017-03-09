@@ -41,3 +41,7 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 **THIRD AREA**
 
 In this phase Joe starts in a zone full of militar cement cabins, where the enemys spawn. Later passed the middle bridge, comes an arid zone where the enemies can't hide, but this part is full of vehicles and just before the door, there are two mortar soldiers covered by wall.
+
+|Image|Name|Points|Description|Areas|
+|----|----|----|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/7/77/Commando_Gunner.png)|Truck Soldier|200|----|----|
