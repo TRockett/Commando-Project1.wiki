@@ -17,9 +17,9 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier.png)|Foot Soldier|200| The most common soldiers, they have a common gun and they can throw grenades. They are faster than Joe so they can shot more frequently. | 1,2,3,4
-|![](http://cdn.wikimg.net/strategywiki/images/c/c0/Commando_Soldier_Wall.png)|Wall Soldier|500|Soldiers covered in a wall, they can't be killed with the Joe's minigun, only with grenades and they can leave the wall and run|1,|
+|![](http://cdn.wikimg.net/strategywiki/images/c/c0/Commando_Soldier_Wall.png)|Wall Soldier|500|Soldiers covered in a wall, they can't be killed with the Joe's minigun, only with grenades and they can leave the wall and run|1,4|
 |![](http://cdn.wikimg.net/strategywiki/images/1/1d/Commando_POW.png)|Prisioner Guards|1000|Two soldiers who lead an ally prisioner, they can't shoot anything but they will run away when Joe comes. If Joe kill both the ally removes his handcuffs and escapes|1,|
-|![](http://cdn.wikimg.net/strategywiki/images/9/96/Commando_Soldier_Mortar.png)|Mortar Soldier|500|In some places there are mortars, this mortars are used by a brown soldier. When Joes approaches him he will leave his position and will start shooting with a common minigun|1,|
+|![](http://cdn.wikimg.net/strategywiki/images/9/96/Commando_Soldier_Mortar.png)|Mortar Soldier|500|In some places there are mortars, this mortars are used by a brown soldier. When Joes approaches him he will leave his position and will start shooting with a common minigun|1,3|
 |![](http://cdn.wikimg.net/strategywiki/images/a/af/Commando_Motorcycle.png)|Motorcycle in bridge| - | Static enemy on a motorcylce on the middle bridge. This unit only can throw grenades and can't be killed|1|
 |![](http://cdn.wikimg.net/strategywiki/images/5/58/Commando_Soldier_Rock.png)|Rock Soldier|500|They are like the wall soldiers but with a rock intead of a wall|1,|
 |![](http://cdn.wikimg.net/strategywiki/images/d/d9/Commando_Commander.png)|Commander|2000|Singular enemy, who appears in very specific places and always alone. He can't shot but he will try to scape from Joe|1,2,3,4|
@@ -37,7 +37,7 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 |![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|This unit is like the motorcycle but it has the singularity that can be destroied, i have **seven hit points**.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|It has the same characteristics that the motorcylce, but it is a car with two soldiers.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|Soldiers in trenchs, they can't move but they can only be killed by grenades.|2,|
-|![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoots bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
+|![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoots bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2,3,4|
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, they can't move so they are an easy target. |2|
 |![](http://cdn.wikimg.net/strategywiki/images/7/70/Commando_Turret.png)|Turrets|500(First hit) 1000(Second hit)|Bulding with small windows where the soldiers shoot. But their guns shoot bigger bullets so there are harder to dodge. It haves 2 hit points, but the regular gun doesn't affect, so Joe has to throw two grenades. |2|
 
@@ -58,4 +58,4 @@ This is the last area of the stage. Joe after crossing the third door reaches a 
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/f/f3/Commando_Soldier_Tower.png)|Tower Soldier|-|This soldier is static in the top off his tower, |----|
+|![](http://cdn.wikimg.net/strategywiki/images/f/f3/Commando_Soldier_Tower.png)|Tower Soldier|-|This soldier is static in the top off his tower, it haves a the common gun with a higher cadence. |4|
