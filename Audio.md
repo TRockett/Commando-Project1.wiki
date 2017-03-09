@@ -1,3 +1,6 @@
+![](https://www.arcade-museum.com/images/118/1181242070156.jpg)   
+
+
 In the following links, you can download the folders with all the songs and sound effects.
 We couldn't find the sound effects from the arcade version, so we will be using the sound effects from the NES version.
 
