@@ -29,10 +29,12 @@ In the beginning of the game Joe jumps off the helicopter and the enemy soldiers
 
 Here Joe starts in a flat field with enemys in trenches and vehicles, cars and motorbikes. If he goes forward there are some army tents where they emerge. Then there is the middle bridge. After the bridge there is another bridge but this one Joe has to pass over because there is a water lake. In the last part there are turret stations. In this area before passing the door the enemies will emerge from tunnel exits from the laterals of the screen.
 
+All the vehicles with the exception of the the Jeep are invulnerable.
+
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|Invunerable vehicle, the only way that he has of killing Joe is by colling him|2|
-|![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|This unit is like the motorcycle but it has the singularity ofs **seven hit points**.|2|
+|![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|Vehicle, the only way that he has of killing Joe is by colling him|2|
+|![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|This unit is like the motorcycle but it has the singularity that can be destroied, i have **seven hit points**.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|It has the same characteristics that the motorcylce, but it is a car with two soldiers.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|Soldiers in trenchs, they can't move but they can only be killed by grenades.|2,|
 |![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoots bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
@@ -46,6 +48,6 @@ In this phase Joe starts in a zone full of militar cement cabins, where the enem
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/7/77/Commando_Gunner.png)|Truck Soldier|200|----|----|
+|![](http://cdn.wikimg.net/strategywiki/images/7/77/Commando_Gunner.png)|Truck Soldier|200|There are common foot soldiers, but they come to the battle field riding a truck and at certain point they jump out.|----|
 |![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio1.jpg)|----|----|----|----|
 |![](https://raw.githubusercontent.com/TRockett/Commando-Project1/a3f3bb72fd0443ae6b5720c0bf2867ebcc9c154b/Camio2.jpg)|----|----|----|----|
