@@ -1,11 +1,11 @@
-
+![](https://www.arcade-museum.com/images/118/1181242070156.jpg)
 ## **Genre**
 
 Commando, in Japan Senjō no Ōkami (戦場の狼, "Wolf of the Battlefield"), is a top-down run and gun vertically scrolling arcade shooter game released by capcom in 1985. It was later released for home consoles and computers.
 Other exponents of the genre are Ikari Warriors and Mercs, sequel to Commando.
 Even though it may seem similar to ‘bullet-hell’ games because of the amount of enemies and projectiles, the lack of a predictable pattern in the direction and amount of projectiles at most given times prevents that, the gameplay in itself is more similar to the ‘Contra’ games despite the change in perspective and not having the rail system.
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/4/45/Mercs_Screenshot.png/220px-Mercs_Screenshot.png)
+![](https://upload.wikimedia.org/wikipedia/en/thumb/4/45/Mercs_Screenshot.png/220px-Mercs_Screenshot.png)   
 Commando's sequel "Mercs"
 
 ## **History**
