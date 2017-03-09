@@ -31,7 +31,7 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 |----|----|----|----|----|
 |![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|----|2|
 |![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|Invunerable vehicle, the single way that has for kill Joe is by colling him|2|
-|![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|----|2|
+|![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|It has the same characteristics that the motorcylce, but it is a car with two soldiers.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|Soldiers in trenchs, they can't move but they can only be killed by grenades.|2,|
 |![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoot bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, but then they can't move so there are an easy target. |2|
