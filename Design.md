@@ -69,3 +69,6 @@ In all the fourth areas there are boxes where our protagonist can get more grena
 ![](https://github.com/TRockett/Commando-Project1/blob/master/3%20boxes.jpg?raw=true) Three grenades.
 
 ![](https://github.com/TRockett/Commando-Project1/blob/master/5%20boxes.jpg?raw=true) Five grenades.
+
+
+When the first stage has ended, the helicopter comes to Joe and brings him to the second stage, this stage is very similar to the first one but the number of enemies in the screen is bigger.
