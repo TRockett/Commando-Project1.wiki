@@ -28,3 +28,18 @@ We couldn't find the sound effects from the arcade version, so we will be using 
 
 ***
 **Commando Sound FX**
+1. Commando Sound Effect_01
+2. Commando Sound Effect_02
+3. Commando Sound Effect (shoot)_03
+4. Commando Sound Effect_04
+5. Commando Sound Effect_05
+6. Commando Sound Effect_06
+7. Commando Sound Effect (helicopter)_07
+8. Commando Sound Effect_08
+9. Commando Sound Effect_09
+10. Commando Sound Effect_10
+11. Commando Sound Effect_11
+12. Commando Sound Effect_12
+13. Commando Sound Effect_13
+14. Commando Sound Effect_14
+15. Commando Sound Effect_15
