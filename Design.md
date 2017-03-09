@@ -36,3 +36,8 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 |![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoot bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
 |![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, but then they can't move so there are an easy target. |2|
 |![](http://cdn.wikimg.net/strategywiki/images/7/70/Commando_Turret.png)|Turrets|-|Bulding with small windows where the soldiers shoot. But their guns shoot bigger bullets so there are harder to dodge. |2|
+
+
+**THIRD AREA**
+
+In this phase Joe start in a zone full of militar cement cabins, where the enemys spawn. Later passed the middle bridge, comes an arid zone where the enemies can't hide.
