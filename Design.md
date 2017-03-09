@@ -59,3 +59,13 @@ This is the last area of the stage. Joe after crossing the third door reaches a 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
 |![](http://cdn.wikimg.net/strategywiki/images/f/f3/Commando_Soldier_Tower.png)|Tower Soldier|-|This soldier is static in the top off his tower, it haves a the common gun with a higher cadence. |4|
+
+**BOXES**
+
+In all the fourth areas there are boxes where our protagonist can get more grenades, there are three types. All the boxes gives 1000 points, but it doesn't give the same amount of grenades:
+
+![](https://github.com/TRockett/Commando-Project1/blob/master/1%20box.jpg?raw=true) One grenade.
+
+![](https://github.com/TRockett/Commando-Project1/blob/master/3%20boxes.jpg?raw=true) Three grenades.
+
+![](https://github.com/TRockett/Commando-Project1/blob/master/5%20boxes.jpg?raw=true) Five grenades.
