@@ -29,18 +29,18 @@ Here Joe starts in a flat field with enemys in trenches and vehicles, cars and m
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
-|![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|Invunerable vehicle, the single way that has for kill Joe is by colling him|2|
-|![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|This unit like the motorcycle but it has the singularity that have **seven hit points**.|2|
+|![](http://cdn.wikimg.net/strategywiki/images/9/91/Commando_Motorcycle2.png)|Motorcycle|-|Invunerable vehicle, the only way that he has of killing Joe is by colling him|2|
+|![](http://cdn.wikimg.net/strategywiki/images/9/97/Commando_Jeep.png)|Jeep|1400|This unit is like the motorcycle but it has the singularity ofs **seven hit points**.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/4/41/Commando_Humvee.png)|Humvee|-|It has the same characteristics that the motorcylce, but it is a car with two soldiers.|2|
 |![](http://cdn.wikimg.net/strategywiki/images/8/87/Commando_Soldier_Trench.png)|Trench Soldier|200|Soldiers in trenchs, they can't move but they can only be killed by grenades.|2,|
-|![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoot bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
-|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, but then they can't move so there are an easy target. |2|
+|![](http://cdn.wikimg.net/strategywiki/images/6/61/Commando_Soldier_Bazooka.png)|Bazooka Soldier|500|Enemy like the foot soldier but with a bazooka, that shoots bigger and faster bullets and the bullets have a little explsion in the end. They are slower than the normal units and have less angle range|2|
+|![](http://cdn.wikimg.net/strategywiki/images/b/b0/Commando_Soldier_Water.png)|Water Soldier|200|Unit that goes under water and suddnely appears, they can't move so they are an easy target. |2|
 |![](http://cdn.wikimg.net/strategywiki/images/7/70/Commando_Turret.png)|Turrets|-|Bulding with small windows where the soldiers shoot. But their guns shoot bigger bullets so there are harder to dodge. |2|
 
 
 **THIRD AREA**
 
-In this phase Joe starts in a zone full of militar cement cabins, where the enemys spawn. Later passed the middle bridge, comes an arid zone where the enemies can't hide, but this part is full of vehicles and just before the door, there are two mortar soldiers covered by wall.
+In this phase Joe starts in a zone full of militar cement cabins, where the enemys spawn. Later passed the middle bridge, comes an arid zone where the enemies can't hide, but this part is full of vehicles and just before the door, there are two mortar soldiers covered by a wall.
 
 |Image|Name|Points|Description|Areas|
 |----|----|----|----|----|
