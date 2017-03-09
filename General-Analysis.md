@@ -14,7 +14,8 @@ The game was developed and distributed by Capcom. The lead designer was Tokuro F
 The game was really well received in the arcade scene: it received several awards by diverse specialised magazines. The later home console ports also were well received by both critique and public. 
 
 
-
+![](https://i.ytimg.com/vi/1SP94GUUSrM/maxresdefault.jpg)
+Commando Cabin
 
 ## **Technical Profile**
 
