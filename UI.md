@@ -1,4 +1,5 @@
-UI Analysis
+![](https://www.arcade-museum.com/images/118/1181242070156.jpg)      
+## **UI Analysis**
 
 The game has a very basic UI which is formed basically by text. It consists on three different screens that loop until a coin is inserted:
 The first one shows the player sprite, below it, a flashing “Insert coin” text in yellow font. Right below the yellow text, the game explains how lives are earned. At the bottom centre of the screen the legal text (Copyright) from Capcom is displayed in blue font. At the top is where the scores for player1 (and player 2 if it’s activated) are displayed at the left (and right) corner(s). At the top centre there is the highest score.
