@@ -75,3 +75,7 @@ In all the fourth areas there are boxes where our protagonist can get more grena
 
 
 When the first stage has ended, the helicopter comes to Joe and brings him to the second stage, this stage is very similar to the first one but the number of enemies in the screen is bigger.
+
+## **Controls**
+
+Joe has four direction buttons, combined to make eight directions. There have two more buttons, one for the minigun and the other for the grenades.
