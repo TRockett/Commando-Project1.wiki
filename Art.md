@@ -1,3 +1,5 @@
+![](https://www.arcade-museum.com/images/118/1181242070156.jpg)     
+
 # **ART STYLE**
 
 The art style is directly connected with the plot of the video game. The entire game takes part in a dried, but also a tropical place because there are some palm trees and grass regions. After, a deserted and destroyed way appears where the effects of the war are shown with the construction of some bunkers, turrets and trenches. 
