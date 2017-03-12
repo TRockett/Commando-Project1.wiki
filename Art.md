@@ -40,5 +40,6 @@ The tile set of the 4th level is quite different from the other ones. When we st
 
 # **SPRITES**
 
+![](https://github.com/TRockett/Commando-Project1/blob/master/sprites.png?raw=true)
 
 
