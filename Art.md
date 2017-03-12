@@ -41,4 +41,4 @@ The tile set of the 4th level is quite different from the other ones. When we st
 # **SPRITES**
 
 
-Super Joe Sprites:
+
