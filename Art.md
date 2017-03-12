@@ -29,6 +29,9 @@ After passing through the second door we arrive to an almost complete dry part, 
 
 **Map of level 3.**
 
+![](https://github.com/TRockett/Commando-Project1/blob/master/Sin%20t%C3%ADtulo-4.png?raw=true)
+
+
 The tile set of the 4th level is quite different from the other ones. When we start the level we see three bridges that we have to cross in order to advance the level. After crossing them you see that the structures are more advanced because now there is one turret and two soldier tents. Another fact that shows that they have improve and also that you are arriving to the centre of the base is the war plane that appears in the right side of the map. Finally, you arrive to the final part of the level where you have to enter to the building in order to finish the level. The colour of the ground of the level is the same as the first one but with less green parts (only in a little part in the middle of the map). The hole map is a bit darker than the other ones because we are arriving at the final stage of the first chapter. 
 
 **Map of level 4.**
