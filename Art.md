@@ -8,6 +8,7 @@ During the game, all the levels follow a similar art style, as they have some re
 When we arrive to the main menu we can see three backgrounds that are constantly changing, showing the main theme and colour of the game (warm colours, normally a big range of oranges and browns and also greys to indicate the structures made by the enemies). 
 
 **Background of the main menu.**
+
 ![](https://github.com/TRockett/Commando-Project1/blob/master/Mapes%20main%20menu.png?raw=true)
 At the beginning of the first level, the helicopter leaves us at the middle of the jungle and while we advance through the enemy base the general theme of the game changes with the appearances of some structures and more enemies. Moreover, the colour change at the middle of the level shows us that the game will become more difficult while we advance and also that we should go even more cautious.
 
