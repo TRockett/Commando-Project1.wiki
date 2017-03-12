@@ -22,6 +22,9 @@ As we progress in the second level, we can see how the terrain gets drier and th
 
 **Map of level 2.**
 
+![](https://github.com/TRockett/Commando-Project1/blob/master/Sin%20t%C3%ADtulo-3.png?raw=true)
+
+
 After passing through the second door we arrive to an almost complete dry part, with some little bunkers that blocks the way and also some holes. As the other levels (except the last one), there is one bridge at the middle of the map in order to divide the level in two parts. After it there aren’t more obstacles until you arrive to the final door and one ruin just after the bridge. The tile set of the level follows the same aspects as the anterior one but with lighter colours creating, even more, the sensation of a dried and solitary place. 
 
 **Map of level 3.**
