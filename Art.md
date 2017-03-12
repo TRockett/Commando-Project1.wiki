@@ -15,6 +15,9 @@ At the beginning of the first level, the helicopter leaves us at the middle of t
 
 **Map of level 1.**
 
+![](https://github.com/TRockett/Commando-Project1/blob/master/Sin%20t%C3%ADtulo-2.png?raw=true)
+
+
 As we progress in the second level, we can see how the terrain gets drier and the appearances of some vehicles and more difficult enemies. We can also appreciate how there are more military structures in the level that give the sensation of danger, as trenches and bunker caves.
 
 **Map of level 2.**
