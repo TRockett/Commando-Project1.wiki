@@ -38,3 +38,7 @@ The tile set of the 4th level is quite different from the other ones. When we st
 
 ![](https://github.com/TRockett/Commando-Project1/blob/master/Sin%20t%C3%ADtulo-5.png?raw=true)
 
+# **SPRITES**
+
+
+Super Joe Sprites:
