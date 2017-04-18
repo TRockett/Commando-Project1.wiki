@@ -30,19 +30,19 @@ Commando
 ***
 ### Members:
 
-_Pol Carrera's resposability and Github account:_
+_Pol Carrera's responsability and Github account:_
 * Art & Design
 * Github account: [Pol Carrera](https://github.com/PolCarCat)
 
-_Marc Gascon's resposability and Github account:_
+_Marc Gascon's responsability and Github account:_
 * QA
 * Github account: [Marc Gascon](https://github.com/Bbaayyuu)
 
-_Nina Lopez's resposability and Github account:_
+_Nina Lopez's responsability and Github account:_
 * Management
 * Github account: [Nina Lopez](https://github.com/ninalb13)
 
-_Marc Moreno's resposability and Github account:_
+_Marc Moreno's responsability and Github account:_
 * Code
 * Github account: [Marc Moreno](https://github.com/marc094)
 
